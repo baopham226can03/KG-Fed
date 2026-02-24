@@ -1,0 +1,78 @@
+{
+  "timestamp": "2026-02-24T21:00:10.035588",
+  "title": "Label Leakage Fix - Complete Report",
+  "checks": [
+    {
+      "id": 1,
+      "name": "Original (Synthetic Embed)",
+      "f1": 0.9921,
+      "status": "❌ FAKE",
+      "issue": "Synthetic embeddings"
+    },
+    {
+      "id": 2,
+      "name": "Honest (No Seeds)",
+      "f1": 0.7796,
+      "status": "⚠️  Unreliable",
+      "issue": "No random seeds"
+    },
+    {
+      "id": 3,
+      "name": "Rigorous (Wrong Data)",
+      "f1": 0.6304,
+      "status": "❌ WRONG",
+      "issue": "67% synthetic data"
+    },
+    {
+      "id": 4,
+      "name": "Original KG (Transductive)",
+      "f1": 0.858,
+      "status": "⚠️  May overestimate",
+      "issue": "Transductive bias"
+    },
+    {
+      "id": 5,
+      "name": "Inductive (Label Leak!)",
+      "f1": 0.8673,
+      "status": "❌ FAKE",
+      "issue": "100% label leakage"
+    },
+    {
+      "id": 6,
+      "name": "No Leak - Structure Only",
+      "f1": 0.4564,
+      "status": "✅ REAL",
+      "issue": "BUT worse than baseline"
+    },
+    {
+      "id": 7,
+      "name": "No Leak - Text Embeddings",
+      "f1": 0.677,
+      "status": "✅ REAL & HONEST",
+      "issue": "Equal to baseline"
+    }
+  ],
+  "baseline_f1": 0.68,
+  "final_f1": 0.677,
+  "improvement_pct": -0.4,
+  "label_leak_discovered": "Check #5 (paranoid_verification.py)",
+  "label_leak_fixed": "Check #7 (load_kg_fixed.py + evaluate_fixed.py)",
+  "key_change": "Features: one-hot encoding → text embeddings + graph structure",
+  "verdict": "FIXED - No more label leakage, honest results",
+  "detailed_results": {
+    "cam_nang": {
+      "f1": 0.5683,
+      "std": 0.1294,
+      "vs_baseline": -16.3
+    },
+    "so_tay": {
+      "f1": 0.7856,
+      "std": 0.0219,
+      "vs_baseline": 15.5
+    },
+    "average": {
+      "f1": 0.677,
+      "vs_baseline": -0.4
+    }
+  }
+}

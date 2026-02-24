@@ -1,0 +1,60 @@
+{
+  "node_classification": {
+    "so_tay_sinh_vien": {
+      "num_nodes": 4344,
+      "num_classes": 7,
+      "embedding_dim": 64,
+      "single_split": {
+        "accuracy": 0.7837423312883436,
+        "f1_score": 0.7825152603236722,
+        "precision": 0.7853797596488713,
+        "recall": 0.7837423312883436
+      },
+      "cross_validation": {
+        "accuracy_mean": 0.7806149342694871,
+        "accuracy_std": 0.013247280311877312,
+        "f1_mean": 0.7796092870019675,
+        "f1_std": 0.013368505875136685,
+        "n_folds": 5
+      },
+      "baselines": {
+        "random": 0.14285714285714285,
+        "majority_class": 0.3275782688766114
+      },
+      "improvement_over_random": 446.430453988641,
+      "improvement_over_majority": 138.2987543546488
+    },
+    "aggregate": {
+      "cv_accuracy_mean": 0.7806149342694871,
+      "cv_f1_mean": 0.7796092870019675
+    }
+  },
+  "link_prediction": {
+    "cam_nang_tuyen_sinh": {
+      "num_edges": 2364,
+      "num_negative_samples": 2364,
+      "accuracy": 0.6208597603946441,
+      "auc_roc": 0.698779276505294,
+      "f1_score": 0.6299862448418156,
+      "precision": 0.614765100671141,
+      "recall": 0.6459802538787024,
+      "used_original_kg": false
+    },
+    "so_tay_sinh_vien": {
+      "num_edges": 2469,
+      "num_negative_samples": 2469,
+      "accuracy": 0.835357624831309,
+      "auc_roc": 0.8723885911186146,
+      "f1_score": 0.8551068883610451,
+      "precision": 0.7635206786850477,
+      "recall": 0.97165991902834,
+      "used_original_kg": false
+    },
+    "aggregate": {
+      "auc_roc_mean": 0.7855839338119543,
+      "f1_mean": 0.7425465666014304
+    }
+  },
+  "evaluation_type": "honest",
+  "notes": "Uses real GNN embeddings, not synthetic from class means"
+}

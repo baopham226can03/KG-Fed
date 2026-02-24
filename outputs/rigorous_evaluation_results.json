@@ -1,0 +1,189 @@
+{
+  "node_classification": {
+    "cam_nang": {
+      "n_runs": 5,
+      "accuracy_mean": 0.5056603773584906,
+      "accuracy_std": 0.03643024418459522,
+      "accuracy_min": 0.4339622641509434,
+      "accuracy_max": 0.5320754716981132,
+      "f1_mean": 0.48213644160664904,
+      "f1_std": 0.0453578785185983,
+      "f1_min": 0.3945852463659506,
+      "f1_max": 0.5139694710346682,
+      "all_runs": [
+        {
+          "seed": 42,
+          "accuracy": 0.5283018867924528,
+          "f1_score": 0.5132637258788398,
+          "num_train": 617,
+          "num_test": 265
+        },
+        {
+          "seed": 43,
+          "accuracy": 0.5320754716981132,
+          "f1_score": 0.5139694710346682,
+          "num_train": 617,
+          "num_test": 265
+        },
+        {
+          "seed": 44,
+          "accuracy": 0.4339622641509434,
+          "f1_score": 0.3945852463659506,
+          "num_train": 617,
+          "num_test": 265
+        },
+        {
+          "seed": 45,
+          "accuracy": 0.5207547169811321,
+          "f1_score": 0.5074101067213218,
+          "num_train": 617,
+          "num_test": 265
+        },
+        {
+          "seed": 46,
+          "accuracy": 0.5132075471698113,
+          "f1_score": 0.4814536580324649,
+          "num_train": 617,
+          "num_test": 265
+        }
+      ]
+    },
+    "so_tay": {
+      "n_runs": 5,
+      "accuracy_mean": 0.7799079754601227,
+      "accuracy_std": 0.01628224788600024,
+      "accuracy_min": 0.7507668711656442,
+      "accuracy_max": 0.7952453987730062,
+      "f1_mean": 0.778611824420551,
+      "f1_std": 0.015969086456885627,
+      "f1_min": 0.7502710859745896,
+      "f1_max": 0.794665003916993,
+      "all_runs": [
+        {
+          "seed": 42,
+          "accuracy": 0.7883435582822086,
+          "f1_score": 0.7870725560745233,
+          "num_train": 3040,
+          "num_test": 1304
+        },
+        {
+          "seed": 43,
+          "accuracy": 0.7914110429447853,
+          "f1_score": 0.7887486892913378,
+          "num_train": 3040,
+          "num_test": 1304
+        },
+        {
+          "seed": 44,
+          "accuracy": 0.7507668711656442,
+          "f1_score": 0.7502710859745896,
+          "num_train": 3040,
+          "num_test": 1304
+        },
+        {
+          "seed": 45,
+          "accuracy": 0.7952453987730062,
+          "f1_score": 0.794665003916993,
+          "num_train": 3040,
+          "num_test": 1304
+        },
+        {
+          "seed": 46,
+          "accuracy": 0.7737730061349694,
+          "f1_score": 0.7723017868453113,
+          "num_train": 3040,
+          "num_test": 1304
+        }
+      ]
+    },
+    "aggregate": {
+      "f1_mean_across_silos": 0.6303741330136,
+      "f1_std_across_silos": 0.14823769140695098
+    }
+  },
+  "link_prediction": {
+    "cam_nang": {
+      "n_runs": 3,
+      "auc_mean": 0.8950988104603209,
+      "auc_std": 0.011102027068061768,
+      "auc_min": 0.8815525995852106,
+      "auc_max": 0.908746334835157,
+      "f1_mean": 0.8111293763010684,
+      "f1_std": 0.01981189509497879,
+      "all_runs": [
+        {
+          "seed": 42,
+          "accuracy": 0.828752642706131,
+          "auc_roc": 0.908746334835157,
+          "f1_score": 0.8370221327967807,
+          "num_edges": 788
+        },
+        {
+          "seed": 43,
+          "accuracy": 0.8033826638477801,
+          "auc_roc": 0.8949974969605949,
+          "f1_score": 0.8074534161490683,
+          "num_edges": 788
+        },
+        {
+          "seed": 44,
+          "accuracy": 0.7906976744186046,
+          "auc_roc": 0.8815525995852106,
+          "f1_score": 0.7889125799573561,
+          "num_edges": 788
+        }
+      ],
+      "original_kg": "outputs/cam_nang_tuyen_sinh_kg.json",
+      "num_original_edges": 788
+    },
+    "so_tay": {
+      "n_runs": 3,
+      "auc_mean": 0.9543974386292734,
+      "auc_std": 0.003959952585941682,
+      "auc_min": 0.9488354177252537,
+      "auc_max": 0.9577439394187743,
+      "f1_mean": 0.906113769271664,
+      "f1_std": 0.004662224675500327,
+      "all_runs": [
+        {
+          "seed": 42,
+          "accuracy": 0.9008097165991903,
+          "auc_roc": 0.9577439394187743,
+          "f1_score": 0.901010101010101,
+          "num_edges": 823
+        },
+        {
+          "seed": 43,
+          "accuracy": 0.9089068825910931,
+          "auc_roc": 0.9566129587437919,
+          "f1_score": 0.9122807017543859,
+          "num_edges": 823
+        },
+        {
+          "seed": 44,
+          "accuracy": 0.9048582995951417,
+          "auc_roc": 0.9488354177252537,
+          "f1_score": 0.9050505050505051,
+          "num_edges": 823
+        }
+      ],
+      "original_kg": "outputs/so_tay_sinh_vien_kg.json",
+      "num_original_edges": 823
+    },
+    "aggregate": {
+      "auc_mean_across_silos": 0.9247481245447972,
+      "auc_std_across_silos": 0.02964931408447624
+    }
+  },
+  "config": {
+    "model_type": "super_ensemble",
+    "n_runs_classification": 5,
+    "n_runs_link_pred": 3,
+    "improvements": [
+      "Fixed random seeds",
+      "Multiple runs for variance",
+      "Original KG edges for link prediction",
+      "Mean \u00b1 std reporting"
+    ]
+  }
+}

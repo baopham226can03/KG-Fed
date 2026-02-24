@@ -1,0 +1,102 @@
+{
+  "node_classification": {
+    "cam_nang_tuyen_sinh": {
+      "silo_name": "cam_nang_tuyen_sinh",
+      "num_nodes": 882,
+      "num_classes": 7,
+      "train_size": 617,
+      "test_size": 265,
+      "accuracy": 0.9886792452830189,
+      "precision": 0.9818396226415095,
+      "recall": 0.9886792452830189,
+      "f1_score": 0.9850592256191769,
+      "classes": [
+        "ADDRESS",
+        "EMAIL",
+        "LOC",
+        "ORG",
+        "PHONE",
+        "POLICY",
+        "WEBSITE"
+      ]
+    },
+    "so_tay_sinh_vien": {
+      "silo_name": "so_tay_sinh_vien",
+      "num_nodes": 4344,
+      "num_classes": 7,
+      "train_size": 3040,
+      "test_size": 1304,
+      "accuracy": 0.9992331288343558,
+      "precision": 0.9992349205894157,
+      "recall": 0.9992331288343558,
+      "f1_score": 0.9992133964768772,
+      "classes": [
+        "ADDRESS",
+        "EMAIL",
+        "LOC",
+        "ORG",
+        "PHONE",
+        "POLICY",
+        "WEBSITE"
+      ]
+    },
+    "aggregate": {
+      "avg_accuracy": 0.9939561870586873,
+      "avg_f1": 0.992136311048027
+    }
+  },
+  "link_prediction": {
+    "cam_nang_tuyen_sinh": {
+      "silo_name": "cam_nang_tuyen_sinh",
+      "num_edges": 788,
+      "positive_samples": 788,
+      "negative_samples": 788,
+      "train_size": 1103,
+      "test_size": 473,
+      "accuracy": 0.7209302325581395,
+      "auc_roc": 0.8009726095973682,
+      "precision": 0.7241379310344828,
+      "recall": 0.711864406779661,
+      "f1_score": 0.717948717948718
+    },
+    "so_tay_sinh_vien": {
+      "silo_name": "so_tay_sinh_vien",
+      "num_edges": 823,
+      "positive_samples": 823,
+      "negative_samples": 823,
+      "train_size": 1152,
+      "test_size": 494,
+      "accuracy": 0.5607287449392713,
+      "auc_roc": 0.6026815715714076,
+      "precision": 0.5619834710743802,
+      "recall": 0.5506072874493927,
+      "f1_score": 0.556237218813906
+    },
+    "aggregate": {
+      "avg_auc_roc": 0.7018270905843879
+    }
+  },
+  "membership_inference": {
+    "cam_nang_tuyen_sinh": {
+      "silo_name": "cam_nang_tuyen_sinh",
+      "total_nodes": 882,
+      "member_nodes": 617,
+      "non_member_nodes": 265,
+      "attack_accuracy": 0.8075471698113208,
+      "attack_auc": 0.8947222989776181,
+      "privacy_score": 0.1924528301886792
+    },
+    "so_tay_sinh_vien": {
+      "silo_name": "so_tay_sinh_vien",
+      "total_nodes": 4344,
+      "member_nodes": 3040,
+      "non_member_nodes": 1304,
+      "attack_accuracy": 0.7177914110429447,
+      "attack_auc": 0.5706173355629877,
+      "privacy_score": 0.28220858895705525
+    },
+    "aggregate": {
+      "avg_privacy_score": 0.23733070957286723
+    }
+  }
+}

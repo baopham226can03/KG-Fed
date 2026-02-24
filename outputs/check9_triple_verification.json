@@ -1,0 +1,28 @@
+{
+  "check_id": 9,
+  "title": "Triple Check - Independent Verification",
+  "critical_findings": [],
+  "num_critical_findings": 0,
+  "status": "PASS",
+  "tests": {
+    "feature_dimensionality": {
+      "fixed_dim": 388,
+      "leaked_dim": 7,
+      "different": true
+    },
+    "predictability_cam_nang": {
+      "avg_f1_fixed": 0.6079495846313887,
+      "avg_f1_leaked": 1.0,
+      "difference": 0.3920504153686113
+    },
+    "predictability_so_tay": {
+      "f1_fixed": 0.8936661099569568,
+      "f1_leaked": 1.0,
+      "difference": 0.10633389004304317
+    },
+    "feature_correlation": {
+      "max_corr_fixed": 0.36602853865980844,
+      "max_corr_leaked": 0.8862948439085536
+    }
+  }
+}

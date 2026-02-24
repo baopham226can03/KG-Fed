@@ -1,0 +1,51 @@
+{
+  "check_id": 10,
+  "title": "Ultimate Audit - Đào Hết Gốc Rễ",
+  "audits_performed": 10,
+  "passes": 10,
+  "warnings": 0,
+  "fails": 0,
+  "critical_issues": [],
+  "warnings_found": [],
+  "audit_details": {
+    "binary_inspection": {
+      "is_binary": false,
+      "features_shape": [
+        294,
+        388
+      ],
+      "min_value": -1.7220364809036255,
+      "max_value": 1.8590914011001587
+    },
+    "information_theory": {
+      "max_mi": 0.1953361792596865,
+      "avg_mi": 0.12768116302467977,
+      "label_entropy": 1.5231717916170255,
+      "mi_to_entropy_ratio": 0.1282430388579572
+    },
+    "12_classifiers": {
+      "results": {
+        "LogisticRegression": 0.8596116122289896,
+        "RidgeClassifier": 0.81001221001221,
+        "SGDClassifier": 0.817063492063492,
+        "RandomForest": 0.4017021276595744,
+        "GradientBoosting": 0.42687074829931976,
+        "AdaBoost": 0.4019272369714847,
+        "SVM-RBF": 0.5625350140056022,
+        "SVM-Linear": 0.8033456373203485,
+        "GaussianNB": 0.5823923444976076,
+        "KNN": 0.7542296918767507,
+        "DecisionTree": 0.3643634143634144,
+        "LDA": 0.6179183135704875
+      },
+      "avg_f1": 0.6168309869057735,
+      "max_f1": 0.8596116122289896
+    },
+    "comparison": {
+      "fixed_f1": 0.8596116122289896,
+      "leaked_f1": 1.0,
+      "difference": 0.14038838777101037
+    }
+  },
+  "final_verdict": "PASS"
+}

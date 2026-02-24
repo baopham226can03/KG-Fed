@@ -1,0 +1,37 @@
+[
+  {
+    "issue": "Transductive vs Inductive",
+    "severity": "MODERATE",
+    "description": "Evaluation uses transductive learning (sees test nodes during GNN training)",
+    "impact": "May overestimate performance for real-world deployment",
+    "fix": "Also report inductive results (train GNN on train subgraph only)"
+  },
+  {
+    "issue": "GNN Sees Test-Test Edges",
+    "severity": "MODERATE",
+    "description": "GNN trained on 42 test-test edges",
+    "impact": "Test embeddings contain information from test subgraph",
+    "fix": "Mask test-test edges during GNN training (inductive setting)"
+  },
+  {
+    "issue": "Unseeded Random Operations",
+    "severity": "MODERATE",
+    "description": "Found 2 random ops without explicit seeding",
+    "impact": "May still have some non-reproducibility",
+    "fix": "Set seed at start of train_gnn_local and ensure it affects all ops"
+  },
+  {
+    "issue": "Small Classes",
+    "severity": "MODERATE",
+    "description": "3 classes with < 10 samples",
+    "impact": "High variance in F1-score, unreliable metrics",
+    "fix": "Use weighted F1 or exclude small classes"
+  },
+  {
+    "issue": "Unfair Baseline Comparison",
+    "severity": "MINOR",
+    "description": "Peak uses better hyperparameters AND bigger model",
+    "impact": "Cannot isolate effect of model architecture",
+    "fix": "Do ablation study with fair hyperparameters"
+  }
+]

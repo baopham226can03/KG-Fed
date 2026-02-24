@@ -1,0 +1,50 @@
+{
+  "evaluation_type": "FIXED_FEATURES_NO_LEAK",
+  "datasets": [
+    {
+      "kg": "outputs/cam_nang_tuyen_sinh_kg.json",
+      "num_nodes": 294,
+      "num_features": 388,
+      "num_classes": 7,
+      "num_runs": 5,
+      "f1_mean": 0.5683457252852122,
+      "f1_std": 0.12939142402288817,
+      "f1_min": 0.4688492063492064,
+      "f1_max": 0.7966666666666666,
+      "accuracy_mean": 0.7796610169491526,
+      "precision_mean": 0.5984969033356131,
+      "recall_mean": 0.5732853648039784,
+      "all_f1_scores": [
+        0.47473170731707315,
+        0.7966666666666666,
+        0.472327441077441,
+        0.629153605015674,
+        0.4688492063492064
+      ]
+    },
+    {
+      "kg": "outputs/so_tay_sinh_vien_kg.json",
+      "num_nodes": 1448,
+      "num_features": 388,
+      "num_classes": 7,
+      "num_runs": 5,
+      "f1_mean": 0.7855772625122392,
+      "f1_std": 0.02185537868368238,
+      "f1_min": 0.7601174437610076,
+      "f1_max": 0.8263117439676136,
+      "accuracy_mean": 0.8924137931034484,
+      "precision_mean": 0.7988207946387351,
+      "recall_mean": 0.7779916377618241,
+      "all_f1_scores": [
+        0.7818678471739695,
+        0.7800687750028306,
+        0.7601174437610076,
+        0.7795205026557744,
+        0.8263117439676136
+      ]
+    }
+  ],
+  "average_f1": 0.6769614938987257,
+  "baseline_f1": 0.68,
+  "improvement_pct": -0.44683913254034097
+}

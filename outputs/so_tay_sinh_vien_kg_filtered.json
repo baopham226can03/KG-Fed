@@ -1,0 +1,1467 @@
+{
+  "nodes": [
+    {
+      "id": "ORG_28",
+      "label": "Phòng Khoa Học Công Nghệ",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_350",
+      "label": "Công ty CP Dầu thực vật Tân Bình",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_294",
+      "label": "Ban Chủ nhiệm Khoa",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_14",
+      "label": "Trường HUIT hiện nay có 6 Cơ sở đào tạo:",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_40",
+      "label": "Khoa Ngoại Ngữ",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_295",
+      "label": "Khoa Các Bộ môn và Đơn vị chức năng:",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_167",
+      "label": "Khoa Công nghệ Điện - Điện tử",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_512",
+      "label": "Khoa Công nghệ Sinh học và Kỹ thuật Môi trường được thành lập năm 2001. Khoa có chức n",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_176",
+      "label": "Khoa Giáo dục thể chất và Quốc phòng An ninh",
+      "type": "ORG"
+    },
+    {
+      "id": "POLICY_42",
+      "label": "Kỹ năng giải quyết vấn đề và ra quyết định",
+      "type": "POLICY"
+    },
+    {
+      "id": "ORG_173",
+      "label": "Khoa Luật",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_348",
+      "label": "Công ty Acecook VN",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_26",
+      "label": "Phòng Công Tác Sinh Viên và Thanh Tra Giáo Dục",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_353",
+      "label": "Công ty Dutch Lady",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_198",
+      "label": "TPHCM",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_35",
+      "label": "Khoa Công Nghệ Điện - Điện Tử",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_2",
+      "label": "Trường Đại học Công Thương Thành phố Hồ Chí Minh (Ho Chi Minh City University of Industry and Trade - HUIT) là một là một cơ sở giáo dục đại học công lập trực thuộc Bộ Công Thương",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_169",
+      "label": "Khoa Tài chính - Kế toán",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_23",
+      "label": "Phòng Đào Tạo",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_355",
+      "label": "Công ty CP NGK Chương Dương",
+      "type": "ORG"
+    },
+    {
+      "id": "POLICY_7",
+      "label": "Kỹ năng mềm",
+      "type": "POLICY"
+    },
+    {
+      "id": "ORG_25",
+      "label": "Phòng Kế Hoạch - Tài Chính",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_344",
+      "label": "Công ty Orion",
+      "type": "ORG"
+    },
+    {
+      "id": "ADDRESS_31",
+      "label": "Địa chỉ: 140 Lê Trọng Tấn, Phường Tây Thạnh, Quận Tân Phú, TP.HCM",
+      "type": "ADDRESS"
+    },
+    {
+      "id": "ORG_265",
+      "label": "Khoa CN Cơ khí",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_775",
+      "label": "Trường Đại học Công Thương TP. Hồ Chí Minh",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_16",
+      "label": "Trung tâm Giáo dục Phổ thông 247 Tân Kỳ Tân Quý",
+      "type": "ORG"
+    },
+    {
+      "id": "EMAIL_10",
+      "label": "linhht@huit.edu.vn",
+      "type": "EMAIL"
+    },
+    {
+      "id": "POLICY_43",
+      "label": "Kỹ năng lãnh đạo và xây dựng nhóm",
+      "type": "POLICY"
+    },
+    {
+      "id": "LOC_0",
+      "label": "Phường Tây Thạnh",
+      "type": "LOC"
+    },
+    {
+      "id": "ORG_15",
+      "label": "Trung tâm Thí nghiệm thực hành: 93 Tân Kỳ Tân Quý",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_31",
+      "label": "Khoa Quản Trị Kinh Doanh",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_37",
+      "label": "Khoa Công Nghệ Hóa Học",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_345",
+      "label": "Công ty Bidrico",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_41",
+      "label": "Khoa Công Nghệ May và Thời Trang",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_168",
+      "label": "Khoa Công nghệ May và Thời trang",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_170",
+      "label": "Khoa Quản trị Kinh doanh",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_30",
+      "label": "Khoa Công Nghệ Thực Phẩm",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_1",
+      "label": "HUIT",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_33",
+      "label": "Khoa Du Lịch và Ẩm Thực",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_172",
+      "label": "Khoa Khoa học Ứng dụng",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_164",
+      "label": "Khoa Công nghệ Hóa học",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_354",
+      "label": "Công ty Thuốc lá Sài Gòn",
+      "type": "ORG"
+    },
+    {
+      "id": "LOC_31",
+      "label": "Quận Tân Phú",
+      "type": "LOC"
+    },
+    {
+      "id": "EMAIL_95",
+      "label": "kllct@huit.edu.vn",
+      "type": "EMAIL"
+    },
+    {
+      "id": "LOC_1",
+      "label": "TP. Hồ Chí Minh",
+      "type": "LOC"
+    },
+    {
+      "id": "ORG_471",
+      "label": "Trường Đại học Công Thương Tp.HCM được thành lập vào ngày 27/6/2016 trên cơ sở đơn vị ti",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_554",
+      "label": "Trường Đại học Công thương TPHCM là đơn vị đào tạo nguồn nhân lực chuyên ngành Tài chính",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_42",
+      "label": "Khoa Khoa Học Ứng Dụng",
+      "type": "ORG"
+    },
+    {
+      "id": "POLICY_12",
+      "label": "Đào tạo lý thuyết (mới) 263 Lê Trọng Tấn",
+      "type": "POLICY"
+    },
+    {
+      "id": "ORG_43",
+      "label": "Khoa Giáo Dục Thể Chất và Quốc Phòng An Ninh",
+      "type": "ORG"
+    },
+    {
+      "id": "EMAIL_279",
+      "label": "Emailinfo@huit.edu.vn",
+      "type": "EMAIL"
+    },
+    {
+      "id": "ORG_32",
+      "label": "Khoa Tài Chính - Kế Toán",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_0",
+      "label": "NCKH",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_174",
+      "label": "Khoa Công nghệ Thông tin",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_409",
+      "label": "Khoa TPHCM",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_363",
+      "label": "Ban Chủ nhiệm Khoa đứng đầu",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_29",
+      "label": "Phòng Quản Trị - Thiết Bị",
+      "type": "ORG"
+    },
+    {
+      "id": "LOC_12",
+      "label": "Đường Bourbon Tây Ninh",
+      "type": "LOC"
+    },
+    {
+      "id": "POLICY_10",
+      "label": "Kỹ năng Lửa xanh",
+      "type": "POLICY"
+    },
+    {
+      "id": "ORG_38",
+      "label": "Khoa Sinh Học và Môi Trường",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_264",
+      "label": "Ban Lãnh đạo Khoa",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_24",
+      "label": "Phòng Tổ Chức - Hành Chính",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_27",
+      "label": "Phòng Sau Đại Học và Hợp Tác Quốc Tế",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_171",
+      "label": "Khoa Du lịch và Ẩm thực",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_346",
+      "label": "Công ty Rượu – Bia – Nước giải khát Sài Gòn",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_347",
+      "label": "Công ty Dầu Golden Hope",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_351",
+      "label": "Công ty CP Dầu thực vật Cái Lân",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_21",
+      "label": "Ban Giám Hiệu",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_166",
+      "label": "Khoa Công nghệ Cơ khí",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_36",
+      "label": "Khoa Công Nghệ Cơ Khí",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_165",
+      "label": "Khoa Sinh học và Môi trường",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_177",
+      "label": "Khoa Lý luận Chính trị",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_175",
+      "label": "Khoa Ngoại ngữ",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_349",
+      "label": "Công ty CP Dầu thực vật Tường An",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_466",
+      "label": "Khoa Trình độ: Tiến sĩ",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_178",
+      "label": "Khoa Thương mại.",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_608",
+      "label": "Phòng Khoa học Công nghệ",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_34",
+      "label": "Khoa Công Nghệ Thông Tin",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_39",
+      "label": "Khoa Chính Trị - Luật",
+      "type": "ORG"
+    },
+    {
+      "id": "ORG_352",
+      "label": "Công ty Coca Cola",
+      "type": "ORG"
+    }
+  ],
+  "edges": [
+    {
+      "source": "ORG_28",
+      "target": "ORG_27",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_28",
+      "target": "ORG_29",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_350",
+      "target": "ORG_349",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_350",
+      "target": "ORG_351",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_294",
+      "target": "ORG_164",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_294",
+      "target": "ORG_295",
+      "relation": "part_of",
+      "confidence": 0.9
+    },
+    {
+      "source": "ORG_14",
+      "target": "LOC_0",
+      "relation": "located_at",
+      "confidence": 0.9
+    },
+    {
+      "source": "ORG_14",
+      "target": "LOC_1",
+      "relation": "located_at",
+      "confidence": 0.9
+    },
+    {
+      "source": "ORG_14",
+      "target": "ORG_1",
+      "relation": "part_of",
+      "confidence": 0.9
+    },
+    {
+      "source": "ORG_40",
+      "target": "ORG_39",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_40",
+      "target": "ORG_41",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_295",
+      "target": "ORG_294",
+      "relation": "part_of",
+      "confidence": 0.9
+    },
+    {
+      "source": "ORG_167",
+      "target": "ORG_166",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_167",
+      "target": "ORG_168",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_512",
+      "target": "ORG_165",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_176",
+      "target": "ORG_174",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_176",
+      "target": "ORG_175",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_176",
+      "target": "ORG_177",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "POLICY_42",
+      "target": "ORG_1",
+      "relation": "affiliated_with",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_173",
+      "target": "ORG_171",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_173",
+      "target": "ORG_172",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_173",
+      "target": "ORG_174",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_173",
+      "target": "ORG_175",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_348",
+      "target": "LOC_12",
+      "relation": "located_at",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_348",
+      "target": "ORG_349",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_26",
+      "target": "ORG_25",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_26",
+      "target": "ORG_27",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_353",
+      "target": "ORG_352",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_353",
+      "target": "ORG_354",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_353",
+      "target": "ORG_355",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_198",
+      "target": "ORG_1",
+      "relation": "part_of",
+      "confidence": 0.9
+    },
+    {
+      "source": "ORG_198",
+      "target": "ORG_198",
+      "relation": "part_of",
+      "confidence": 0.9
+    },
+    {
+      "source": "ORG_198",
+      "target": "ORG_409",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_35",
+      "target": "ORG_34",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_35",
+      "target": "ORG_36",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_2",
+      "target": "ORG_1",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_169",
+      "target": "ORG_168",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_169",
+      "target": "ORG_170",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_169",
+      "target": "ORG_554",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_23",
+      "target": "ORG_21",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_23",
+      "target": "ORG_24",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_23",
+      "target": "ORG_25",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_355",
+      "target": "ORG_353",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_355",
+      "target": "ORG_354",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "POLICY_7",
+      "target": "ORG_1",
+      "relation": "affiliated_with",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_25",
+      "target": "ORG_23",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_25",
+      "target": "ORG_24",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_25",
+      "target": "ORG_26",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_344",
+      "target": "ORG_345",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_344",
+      "target": "ORG_346",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_265",
+      "target": "LOC_1",
+      "relation": "located_at",
+      "confidence": 0.9
+    },
+    {
+      "source": "ORG_775",
+      "target": "ADDRESS_31",
+      "relation": "located_at",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_775",
+      "target": "LOC_0",
+      "relation": "located_at",
+      "confidence": 0.9
+    },
+    {
+      "source": "ORG_775",
+      "target": "LOC_31",
+      "relation": "located_at",
+      "confidence": 0.9
+    },
+    {
+      "source": "ORG_775",
+      "target": "EMAIL_279",
+      "relation": "has_contact",
+      "confidence": 0.9
+    },
+    {
+      "source": "ORG_775",
+      "target": "ORG_1",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_16",
+      "target": "LOC_0",
+      "relation": "located_at",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_16",
+      "target": "LOC_1",
+      "relation": "located_at",
+      "confidence": 0.6
+    },
+    {
+      "source": "POLICY_43",
+      "target": "ORG_1",
+      "relation": "affiliated_with",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_15",
+      "target": "LOC_0",
+      "relation": "located_at",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_15",
+      "target": "LOC_1",
+      "relation": "located_at",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_31",
+      "target": "ORG_30",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_31",
+      "target": "ORG_32",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_37",
+      "target": "ORG_36",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_37",
+      "target": "ORG_38",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_345",
+      "target": "ORG_344",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_345",
+      "target": "ORG_346",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_41",
+      "target": "ORG_39",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_41",
+      "target": "ORG_40",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_41",
+      "target": "ORG_42",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_168",
+      "target": "ORG_167",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_168",
+      "target": "ORG_169",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_170",
+      "target": "ORG_169",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_170",
+      "target": "ORG_171",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_30",
+      "target": "ORG_29",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_30",
+      "target": "ORG_31",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_1",
+      "target": "POLICY_10",
+      "relation": "supports",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_1",
+      "target": "POLICY_7",
+      "relation": "supports",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_1",
+      "target": "ORG_1",
+      "relation": "part_of",
+      "confidence": 0.9
+    },
+    {
+      "source": "ORG_1",
+      "target": "ORG_2",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_1",
+      "target": "ORG_14",
+      "relation": "part_of",
+      "confidence": 0.9
+    },
+    {
+      "source": "ORG_1",
+      "target": "ORG_0",
+      "relation": "part_of",
+      "confidence": 0.9
+    },
+    {
+      "source": "ORG_1",
+      "target": "POLICY_42",
+      "relation": "supports",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_1",
+      "target": "POLICY_43",
+      "relation": "supports",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_1",
+      "target": "ORG_198",
+      "relation": "part_of",
+      "confidence": 0.9
+    },
+    {
+      "source": "ORG_1",
+      "target": "ORG_164",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_1",
+      "target": "LOC_0",
+      "relation": "located_at",
+      "confidence": 0.9
+    },
+    {
+      "source": "ORG_1",
+      "target": "LOC_31",
+      "relation": "located_at",
+      "confidence": 0.9
+    },
+    {
+      "source": "ORG_1",
+      "target": "EMAIL_279",
+      "relation": "has_contact",
+      "confidence": 0.9
+    },
+    {
+      "source": "ORG_1",
+      "target": "ORG_775",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_33",
+      "target": "ORG_32",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_33",
+      "target": "ORG_34",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_172",
+      "target": "ORG_171",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_172",
+      "target": "ORG_173",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_172",
+      "target": "ORG_174",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_164",
+      "target": "ORG_165",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_164",
+      "target": "ORG_1",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_164",
+      "target": "ORG_294",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_354",
+      "target": "ORG_352",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_354",
+      "target": "ORG_353",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_354",
+      "target": "ORG_355",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_471",
+      "target": "ORG_175",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_554",
+      "target": "ORG_169",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_42",
+      "target": "ORG_41",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_42",
+      "target": "ORG_43",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "POLICY_12",
+      "target": "LOC_0",
+      "relation": "located_at",
+      "confidence": 0.9
+    },
+    {
+      "source": "POLICY_12",
+      "target": "LOC_1",
+      "relation": "located_at",
+      "confidence": 0.9
+    },
+    {
+      "source": "ORG_43",
+      "target": "ORG_42",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_32",
+      "target": "ORG_31",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_32",
+      "target": "ORG_33",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_0",
+      "target": "ORG_0",
+      "relation": "part_of",
+      "confidence": 0.9
+    },
+    {
+      "source": "ORG_0",
+      "target": "ORG_1",
+      "relation": "part_of",
+      "confidence": 0.9
+    },
+    {
+      "source": "ORG_0",
+      "target": "ORG_608",
+      "relation": "part_of",
+      "confidence": 0.9
+    },
+    {
+      "source": "ORG_174",
+      "target": "ORG_172",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_174",
+      "target": "ORG_173",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_174",
+      "target": "ORG_175",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_174",
+      "target": "ORG_176",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_409",
+      "target": "ORG_198",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_363",
+      "target": "ORG_171",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_29",
+      "target": "ORG_28",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_29",
+      "target": "ORG_30",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "POLICY_10",
+      "target": "ORG_1",
+      "relation": "affiliated_with",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_38",
+      "target": "ORG_36",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_38",
+      "target": "ORG_37",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_38",
+      "target": "ORG_39",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_264",
+      "target": "ORG_166",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_24",
+      "target": "ORG_23",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_24",
+      "target": "ORG_25",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_27",
+      "target": "ORG_26",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_27",
+      "target": "ORG_28",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_171",
+      "target": "ORG_170",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_171",
+      "target": "ORG_172",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_171",
+      "target": "ORG_173",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_171",
+      "target": "ORG_363",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_346",
+      "target": "ORG_344",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_346",
+      "target": "ORG_345",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_346",
+      "target": "ORG_347",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_347",
+      "target": "LOC_12",
+      "relation": "located_at",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_347",
+      "target": "ORG_346",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_351",
+      "target": "ORG_350",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_351",
+      "target": "ORG_352",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_21",
+      "target": "ORG_21",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_21",
+      "target": "ORG_23",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_166",
+      "target": "ORG_165",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_166",
+      "target": "ORG_167",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_166",
+      "target": "ORG_264",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_36",
+      "target": "ORG_35",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_36",
+      "target": "ORG_37",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_36",
+      "target": "ORG_38",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_165",
+      "target": "ORG_164",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_165",
+      "target": "ORG_166",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_165",
+      "target": "ORG_512",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_177",
+      "target": "ORG_176",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_177",
+      "target": "ORG_178",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_177",
+      "target": "EMAIL_95",
+      "relation": "has_contact",
+      "confidence": 0.9
+    },
+    {
+      "source": "ORG_177",
+      "target": "EMAIL_10",
+      "relation": "has_contact",
+      "confidence": 0.9
+    },
+    {
+      "source": "ORG_175",
+      "target": "ORG_173",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_175",
+      "target": "ORG_174",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_175",
+      "target": "ORG_176",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_175",
+      "target": "ORG_175",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_175",
+      "target": "ORG_471",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_349",
+      "target": "ORG_348",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_349",
+      "target": "ORG_350",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_466",
+      "target": "EMAIL_95",
+      "relation": "has_contact",
+      "confidence": 0.9
+    },
+    {
+      "source": "ORG_466",
+      "target": "EMAIL_10",
+      "relation": "has_contact",
+      "confidence": 0.9
+    },
+    {
+      "source": "ORG_178",
+      "target": "ORG_177",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_608",
+      "target": "ORG_0",
+      "relation": "part_of",
+      "confidence": 0.9
+    },
+    {
+      "source": "ORG_34",
+      "target": "ORG_33",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_34",
+      "target": "ORG_35",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_39",
+      "target": "ORG_38",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_39",
+      "target": "ORG_40",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_39",
+      "target": "ORG_41",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_352",
+      "target": "ORG_351",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_352",
+      "target": "ORG_353",
+      "relation": "part_of",
+      "confidence": 0.6
+    },
+    {
+      "source": "ORG_352",
+      "target": "ORG_354",
+      "relation": "part_of",
+      "confidence": 0.6
+    }
+  ],
+  "metadata": {
+    "num_nodes": 81,
+    "num_edges": 175,
+    "density": 0.02700617283950617,
+    "num_components": 3
+  }
+}

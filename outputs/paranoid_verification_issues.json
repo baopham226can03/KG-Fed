@@ -1,0 +1,19 @@
+[
+  {
+    "check": 1,
+    "issue": "Label Leakage in Node Features",
+    "severity": "CRITICAL",
+    "description": "Node features include one-hot encoded entity type (the label)",
+    "impact": "F1=0.87 is from label leakage, not learning",
+    "fix": "Remove entity type from features, use only: text embeddings, degree, etc.",
+    "smoking_gun": "F1=1.0000 from features alone"
+  },
+  {
+    "check": 6,
+    "issue": "Inductive > Transductive",
+    "severity": "MODERATE",
+    "description": "Inductive F1 (0.87) > Transductive F1 (0.86)",
+    "impact": "Unexpected, but within margin of error",
+    "fix": "Run more trials to confirm"
+  }
+]

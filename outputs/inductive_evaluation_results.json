@@ -1,0 +1,100 @@
+{
+  "cam_nang": {
+    "kg_path": "outputs/cam_nang_tuyen_sinh_kg.json",
+    "setting": "inductive",
+    "num_nodes": 294,
+    "n_runs": 5,
+    "f1_mean": 0.8184700320080435,
+    "f1_std": 0.026800516490982133,
+    "f1_min": 0.7800409087107166,
+    "f1_max": 0.8494216787838732,
+    "all_runs": [
+      {
+        "seed": 42,
+        "accuracy": 0.8651685393258427,
+        "f1_score": 0.837800118273211,
+        "num_train": 205,
+        "num_test": 89
+      },
+      {
+        "seed": 43,
+        "accuracy": 0.8651685393258427,
+        "f1_score": 0.8494216787838732,
+        "num_train": 205,
+        "num_test": 89
+      },
+      {
+        "seed": 44,
+        "accuracy": 0.8764044943820225,
+        "f1_score": 0.831420194648609,
+        "num_train": 205,
+        "num_test": 89
+      },
+      {
+        "seed": 45,
+        "accuracy": 0.8202247191011236,
+        "f1_score": 0.7800409087107166,
+        "num_train": 205,
+        "num_test": 89
+      },
+      {
+        "seed": 46,
+        "accuracy": 0.8089887640449438,
+        "f1_score": 0.7936672596238072,
+        "num_train": 205,
+        "num_test": 89
+      }
+    ]
+  },
+  "so_tay": {
+    "kg_path": "outputs/so_tay_sinh_vien_kg.json",
+    "setting": "inductive",
+    "num_nodes": 1448,
+    "n_runs": 5,
+    "f1_mean": 0.9161260805275019,
+    "f1_std": 0.012313672447557248,
+    "f1_min": 0.8955245737227282,
+    "f1_max": 0.9277570139340348,
+    "all_runs": [
+      {
+        "seed": 42,
+        "accuracy": 0.9287356321839081,
+        "f1_score": 0.9251929851610536,
+        "num_train": 1013,
+        "num_test": 435
+      },
+      {
+        "seed": 43,
+        "accuracy": 0.9126436781609195,
+        "f1_score": 0.908454970868764,
+        "num_train": 1013,
+        "num_test": 435
+      },
+      {
+        "seed": 44,
+        "accuracy": 0.8988505747126436,
+        "f1_score": 0.8955245737227282,
+        "num_train": 1013,
+        "num_test": 435
+      },
+      {
+        "seed": 45,
+        "accuracy": 0.9264367816091954,
+        "f1_score": 0.9237008589509286,
+        "num_train": 1013,
+        "num_test": 435
+      },
+      {
+        "seed": 46,
+        "accuracy": 0.9310344827586207,
+        "f1_score": 0.9277570139340348,
+        "num_train": 1013,
+        "num_test": 435
+      }
+    ]
+  },
+  "aggregate": {
+    "f1_mean_across_silos": 0.8672980562677727,
+    "f1_std_across_silos": 0.04882802425972921
+  }
+}

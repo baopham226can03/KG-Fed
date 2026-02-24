@@ -1,0 +1,556 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d6" for="edge" attr.name="confidence" attr.type="double"/>
+<key id="d5" for="edge" attr.name="relation" attr.type="string"/>
+<key id="d4" for="edge" attr.name="target" attr.type="string"/>
+<key id="d3" for="edge" attr.name="source" attr.type="string"/>
+<key id="d2" for="node" attr.name="type" attr.type="string"/>
+<key id="d1" for="node" attr.name="label" attr.type="string"/>
+<key id="d0" for="node" attr.name="id" attr.type="string"/>
+<graph edgedefault="directed"><node id="ORG_2">
+  <data key="d0">ORG_2</data>
+  <data key="d1">ĐGNL</data>
+  <data key="d2">ORG</data>
+</node>
+<node id="ORG_3">
+  <data key="d0">ORG_3</data>
+  <data key="d1">ĐHQG-HCM</data>
+  <data key="d2">ORG</data>
+</node>
+<node id="WEBSITE_3">
+  <data key="d0">WEBSITE_3</data>
+  <data key="d1">http://thinangluc.vnuhcm.edu.vn</data>
+  <data key="d2">WEBSITE</data>
+</node>
+<node id="ORG_6">
+  <data key="d0">ORG_6</data>
+  <data key="d1">HUIT</data>
+  <data key="d2">ORG</data>
+</node>
+<node id="POLICY_7">
+  <data key="d0">POLICY_7</data>
+  <data key="d1">Quy định chế độ</data>
+  <data key="d2">POLICY</data>
+</node>
+<node id="ORG_20">
+  <data key="d0">ORG_20</data>
+  <data key="d1">THPT</data>
+  <data key="d2">ORG</data>
+</node>
+<node id="ORG_21">
+  <data key="d0">ORG_21</data>
+  <data key="d1">ĐHQG</data>
+  <data key="d2">ORG</data>
+</node>
+<node id="POLICY_9">
+  <data key="d0">POLICY_9</data>
+  <data key="d1">Quy chế tuyển sinh đại học của Bộ Giáo dục &amp; Đào tạo</data>
+  <data key="d2">POLICY</data>
+</node>
+<node id="ORG_26">
+  <data key="d0">ORG_26</data>
+  <data key="d1">Trường Đại học công lập.</data>
+  <data key="d2">ORG</data>
+</node>
+<node id="ORG_37">
+  <data key="d0">ORG_37</data>
+  <data key="d1">Trường Đại học công lập;</data>
+  <data key="d2">ORG</data>
+</node>
+<node id="ORG_46">
+  <data key="d0">ORG_46</data>
+  <data key="d1">Câu lạc bộ HUFI;</data>
+  <data key="d2">ORG</data>
+</node>
+<node id="ORG_47">
+  <data key="d0">ORG_47</data>
+  <data key="d1">Câu lạc bộ Pháp lý HUIT;</data>
+  <data key="d2">ORG</data>
+</node>
+<node id="ORG_80">
+  <data key="d0">ORG_80</data>
+  <data key="d1">Trường HUIT hiện nay có 6 Cơ sở đào tạo:</data>
+  <data key="d2">ORG</data>
+</node>
+<node id="LOC_3">
+  <data key="d0">LOC_3</data>
+  <data key="d1">Phường Tây Thạnh</data>
+  <data key="d2">LOC</data>
+</node>
+<node id="LOC_4">
+  <data key="d0">LOC_4</data>
+  <data key="d1">TP. Hồ Chí Minh</data>
+  <data key="d2">LOC</data>
+</node>
+<node id="ORG_81">
+  <data key="d0">ORG_81</data>
+  <data key="d1">Trung tâm Thí nghiệm thực hành: 93 Tân Kỳ Tân Quý</data>
+  <data key="d2">ORG</data>
+</node>
+<node id="ORG_82">
+  <data key="d0">ORG_82</data>
+  <data key="d1">Trung tâm Giáo dục Phổ thông 247 Tân Kỳ Tân Quý</data>
+  <data key="d2">ORG</data>
+</node>
+<node id="POLICY_54">
+  <data key="d0">POLICY_54</data>
+  <data key="d1">Đào tạo lý thuyết (mới) 263 Lê Trọng Tấn</data>
+  <data key="d2">POLICY</data>
+</node>
+<node id="POLICY_59">
+  <data key="d0">POLICY_59</data>
+  <data key="d1">Chương trình phù hợp với mọi người học</data>
+  <data key="d2">POLICY</data>
+</node>
+<node id="ORG_107">
+  <data key="d0">ORG_107</data>
+  <data key="d1">Đại học Lỗ Đông (2 năm cuối): 7.000 NDT/học kỳ (~25</data>
+  <data key="d2">ORG</data>
+</node>
+<node id="ORG_109">
+  <data key="d0">ORG_109</data>
+  <data key="d1">Bộ Giáo dục và Đào tạo</data>
+  <data key="d2">ORG</data>
+</node>
+<node id="POLICY_60">
+  <data key="d0">POLICY_60</data>
+  <data key="d1">Tuyển sinh trong cả nước</data>
+  <data key="d2">POLICY</data>
+</node>
+<node id="ORG_117">
+  <data key="d0">ORG_117</data>
+  <data key="d1">Bộ Giáo dục và Đào tạo Phương thức 4: xét tuyển thẳng</data>
+  <data key="d2">ORG</data>
+</node>
+<node id="ORG_135">
+  <data key="d0">ORG_135</data>
+  <data key="d1">TPHCM</data>
+  <data key="d2">ORG</data>
+</node>
+<node id="ORG_136">
+  <data key="d0">ORG_136</data>
+  <data key="d1">Đại học Quốc gia Thành phố Hồ Chí Minh năm 2025.</data>
+  <data key="d2">ORG</data>
+</node>
+<node id="ORG_137">
+  <data key="d0">ORG_137</data>
+  <data key="d1">Đại học Sư phạm TPHCM kết hợp kết quả học tập THPT theo tổ hợp môn tương ứng với từng ngành</data>
+  <data key="d2">ORG</data>
+</node>
+<node id="ORG_151">
+  <data key="d0">ORG_151</data>
+  <data key="d1">Trường Đại học Công Thương TP. Hồ Chí Minh</data>
+  <data key="d2">ORG</data>
+</node>
+<node id="LOC_13">
+  <data key="d0">LOC_13</data>
+  <data key="d1">Quận Tân Phú</data>
+  <data key="d2">LOC</data>
+</node>
+<node id="EMAIL_0">
+  <data key="d0">EMAIL_0</data>
+  <data key="d1">Emailinfo@huit.edu.vn</data>
+  <data key="d2">EMAIL</data>
+</node>
+<edge source="ORG_2" target="WEBSITE_3">
+  <data key="d3">ORG_2</data>
+  <data key="d4">WEBSITE_3</data>
+  <data key="d5">has_contact</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_2" target="ORG_3">
+  <data key="d3">ORG_2</data>
+  <data key="d4">ORG_3</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.6</data>
+</edge>
+<edge source="ORG_2" target="ORG_21">
+  <data key="d3">ORG_2</data>
+  <data key="d4">ORG_21</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.6</data>
+</edge>
+<edge source="ORG_2" target="ORG_135">
+  <data key="d3">ORG_2</data>
+  <data key="d4">ORG_135</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_2" target="ORG_20">
+  <data key="d3">ORG_2</data>
+  <data key="d4">ORG_20</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_3" target="WEBSITE_3">
+  <data key="d3">ORG_3</data>
+  <data key="d4">WEBSITE_3</data>
+  <data key="d5">has_contact</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_3" target="ORG_2">
+  <data key="d3">ORG_3</data>
+  <data key="d4">ORG_2</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.6</data>
+</edge>
+<edge source="ORG_6" target="POLICY_7">
+  <data key="d3">ORG_6</data>
+  <data key="d4">POLICY_7</data>
+  <data key="d5">supports</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_6" target="ORG_6">
+  <data key="d3">ORG_6</data>
+  <data key="d4">ORG_6</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_6" target="ORG_26">
+  <data key="d3">ORG_6</data>
+  <data key="d4">ORG_26</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_6" target="ORG_37">
+  <data key="d3">ORG_6</data>
+  <data key="d4">ORG_37</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_6" target="LOC_3">
+  <data key="d3">ORG_6</data>
+  <data key="d4">LOC_3</data>
+  <data key="d5">located_at</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_6" target="LOC_4">
+  <data key="d3">ORG_6</data>
+  <data key="d4">LOC_4</data>
+  <data key="d5">located_at</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_6" target="ORG_80">
+  <data key="d3">ORG_6</data>
+  <data key="d4">ORG_80</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.6</data>
+</edge>
+<edge source="ORG_6" target="ORG_107">
+  <data key="d3">ORG_6</data>
+  <data key="d4">ORG_107</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_6" target="LOC_13">
+  <data key="d3">ORG_6</data>
+  <data key="d4">LOC_13</data>
+  <data key="d5">located_at</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_6" target="EMAIL_0">
+  <data key="d3">ORG_6</data>
+  <data key="d4">EMAIL_0</data>
+  <data key="d5">has_contact</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_6" target="ORG_151">
+  <data key="d3">ORG_6</data>
+  <data key="d4">ORG_151</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.6</data>
+</edge>
+<edge source="ORG_6" target="ORG_135">
+  <data key="d3">ORG_6</data>
+  <data key="d4">ORG_135</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="POLICY_7" target="ORG_6">
+  <data key="d3">POLICY_7</data>
+  <data key="d4">ORG_6</data>
+  <data key="d5">affiliated_with</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_20" target="ORG_20">
+  <data key="d3">ORG_20</data>
+  <data key="d4">ORG_20</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_20" target="POLICY_59">
+  <data key="d3">ORG_20</data>
+  <data key="d4">POLICY_59</data>
+  <data key="d5">offers</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_20" target="POLICY_60">
+  <data key="d3">ORG_20</data>
+  <data key="d4">POLICY_60</data>
+  <data key="d5">offers</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_20" target="ORG_109">
+  <data key="d3">ORG_20</data>
+  <data key="d4">ORG_109</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_20" target="ORG_2">
+  <data key="d3">ORG_20</data>
+  <data key="d4">ORG_2</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_20" target="ORG_135">
+  <data key="d3">ORG_20</data>
+  <data key="d4">ORG_135</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.6</data>
+</edge>
+<edge source="ORG_20" target="ORG_137">
+  <data key="d3">ORG_20</data>
+  <data key="d4">ORG_137</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_21" target="POLICY_9">
+  <data key="d3">ORG_21</data>
+  <data key="d4">POLICY_9</data>
+  <data key="d5">supports</data>
+  <data key="d6">0.6</data>
+</edge>
+<edge source="ORG_21" target="ORG_2">
+  <data key="d3">ORG_21</data>
+  <data key="d4">ORG_2</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.6</data>
+</edge>
+<edge source="ORG_21" target="ORG_135">
+  <data key="d3">ORG_21</data>
+  <data key="d4">ORG_135</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.6</data>
+</edge>
+<edge source="ORG_21" target="ORG_136">
+  <data key="d3">ORG_21</data>
+  <data key="d4">ORG_136</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="POLICY_9" target="ORG_21">
+  <data key="d3">POLICY_9</data>
+  <data key="d4">ORG_21</data>
+  <data key="d5">affiliated_with</data>
+  <data key="d6">0.6</data>
+</edge>
+<edge source="ORG_26" target="ORG_46">
+  <data key="d3">ORG_26</data>
+  <data key="d4">ORG_46</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_26" target="ORG_47">
+  <data key="d3">ORG_26</data>
+  <data key="d4">ORG_47</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_26" target="ORG_6">
+  <data key="d3">ORG_26</data>
+  <data key="d4">ORG_6</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_37" target="ORG_6">
+  <data key="d3">ORG_37</data>
+  <data key="d4">ORG_6</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_46" target="ORG_26">
+  <data key="d3">ORG_46</data>
+  <data key="d4">ORG_26</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_47" target="ORG_26">
+  <data key="d3">ORG_47</data>
+  <data key="d4">ORG_26</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_80" target="LOC_3">
+  <data key="d3">ORG_80</data>
+  <data key="d4">LOC_3</data>
+  <data key="d5">located_at</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_80" target="LOC_4">
+  <data key="d3">ORG_80</data>
+  <data key="d4">LOC_4</data>
+  <data key="d5">located_at</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_80" target="ORG_6">
+  <data key="d3">ORG_80</data>
+  <data key="d4">ORG_6</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.6</data>
+</edge>
+<edge source="ORG_81" target="LOC_3">
+  <data key="d3">ORG_81</data>
+  <data key="d4">LOC_3</data>
+  <data key="d5">located_at</data>
+  <data key="d6">0.6</data>
+</edge>
+<edge source="ORG_81" target="LOC_4">
+  <data key="d3">ORG_81</data>
+  <data key="d4">LOC_4</data>
+  <data key="d5">located_at</data>
+  <data key="d6">0.6</data>
+</edge>
+<edge source="ORG_82" target="LOC_3">
+  <data key="d3">ORG_82</data>
+  <data key="d4">LOC_3</data>
+  <data key="d5">located_at</data>
+  <data key="d6">0.6</data>
+</edge>
+<edge source="ORG_82" target="LOC_4">
+  <data key="d3">ORG_82</data>
+  <data key="d4">LOC_4</data>
+  <data key="d5">located_at</data>
+  <data key="d6">0.6</data>
+</edge>
+<edge source="POLICY_54" target="LOC_3">
+  <data key="d3">POLICY_54</data>
+  <data key="d4">LOC_3</data>
+  <data key="d5">located_at</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="POLICY_54" target="LOC_4">
+  <data key="d3">POLICY_54</data>
+  <data key="d4">LOC_4</data>
+  <data key="d5">located_at</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="POLICY_59" target="ORG_6">
+  <data key="d3">POLICY_59</data>
+  <data key="d4">ORG_6</data>
+  <data key="d5">affiliated_with</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="POLICY_59" target="ORG_107">
+  <data key="d3">POLICY_59</data>
+  <data key="d4">ORG_107</data>
+  <data key="d5">affiliated_with</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_107" target="ORG_6">
+  <data key="d3">ORG_107</data>
+  <data key="d4">ORG_6</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_109" target="POLICY_60">
+  <data key="d3">ORG_109</data>
+  <data key="d4">POLICY_60</data>
+  <data key="d5">offers</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_109" target="ORG_20">
+  <data key="d3">ORG_109</data>
+  <data key="d4">ORG_20</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_109" target="ORG_117">
+  <data key="d3">ORG_109</data>
+  <data key="d4">ORG_117</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_117" target="ORG_109">
+  <data key="d3">ORG_117</data>
+  <data key="d4">ORG_109</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_135" target="ORG_21">
+  <data key="d3">ORG_135</data>
+  <data key="d4">ORG_21</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.6</data>
+</edge>
+<edge source="ORG_135" target="ORG_136">
+  <data key="d3">ORG_135</data>
+  <data key="d4">ORG_136</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_135" target="ORG_2">
+  <data key="d3">ORG_135</data>
+  <data key="d4">ORG_2</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_135" target="ORG_20">
+  <data key="d3">ORG_135</data>
+  <data key="d4">ORG_20</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.6</data>
+</edge>
+<edge source="ORG_135" target="ORG_135">
+  <data key="d3">ORG_135</data>
+  <data key="d4">ORG_135</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_135" target="ORG_6">
+  <data key="d3">ORG_135</data>
+  <data key="d4">ORG_6</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_136" target="ORG_21">
+  <data key="d3">ORG_136</data>
+  <data key="d4">ORG_21</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_136" target="ORG_135">
+  <data key="d3">ORG_136</data>
+  <data key="d4">ORG_135</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_137" target="ORG_20">
+  <data key="d3">ORG_137</data>
+  <data key="d4">ORG_20</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_151" target="LOC_3">
+  <data key="d3">ORG_151</data>
+  <data key="d4">LOC_3</data>
+  <data key="d5">located_at</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_151" target="LOC_13">
+  <data key="d3">ORG_151</data>
+  <data key="d4">LOC_13</data>
+  <data key="d5">located_at</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_151" target="EMAIL_0">
+  <data key="d3">ORG_151</data>
+  <data key="d4">EMAIL_0</data>
+  <data key="d5">has_contact</data>
+  <data key="d6">0.9</data>
+</edge>
+<edge source="ORG_151" target="ORG_6">
+  <data key="d3">ORG_151</data>
+  <data key="d4">ORG_6</data>
+  <data key="d5">part_of</data>
+  <data key="d6">0.6</data>
+</edge>
+</graph></graphml>

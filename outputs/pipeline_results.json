@@ -1,0 +1,32 @@
+{
+  "timestamp": "2026-02-24 11:24:59",
+  "total_time": 13.800051212310791,
+  "success": true,
+  "phases": [
+    {
+      "phase": "Phase 1: Multi-Silo KG Construction",
+      "success": true,
+      "time": 0.8280429840087891
+    },
+    {
+      "phase": "Phase 2: Local GNN Training",
+      "success": true,
+      "time": 4.757117033004761
+    },
+    {
+      "phase": "Phase 3.1: Federated Aggregation (FedSSP + FedSpray)",
+      "success": true,
+      "time": 0.12015938758850098
+    },
+    {
+      "phase": "Phase 3.2: FedVN (Virtual Nodes)",
+      "success": true,
+      "time": 3.31040096282959
+    },
+    {
+      "phase": "Phase 4: Evaluation",
+      "success": true,
+      "time": 2.2590346336364746
+    }
+  ]
+}
